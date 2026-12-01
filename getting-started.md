@@ -79,6 +79,6 @@ The goal is to let players spend less time preparing and more time testing build
 
 From here you can focus on leveling, farming, party play, MVP hunting, PvP, War of Emperium, and guild activities throughout the Episode 12 world.
 
-Use the [official Game Database](https://romidgard.com/database/) to search Episode 12 monsters and items, check drop sources and spawn locations, and plan your hunting or equipment builds. See the [Game Database guide](game-database.md) for details.
+Use the [official Game Database](https://romidgard.com/database/) to search Episode 12 monsters and items, check drop sources, and plan your hunting or equipment builds. Explore available maps, minimaps, and map monster listings through the [Map Database](map-database.md).
 
 Continue with [Server Features](server-features.md) to learn about the server's major systems.
