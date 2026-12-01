@@ -115,17 +115,18 @@ Players can test builds, equipment, and teamwork through supported PvP environme
 
 **Battlegrounds is implemented and available** as part of Return of Midgard's classic Episode 12 gameplay experience.
 
-## War of Emperium (WoE) & MoE
+## War of Emperium (WoE)
 
-### Current Schedule
+**Current WoE schedule (GMT+8 / Philippine Time):**
 
-All times are **GMT+8 (Philippine Time)**.
+| Day | Time | Castle |
+| --- | --- | --- |
+| Wednesday | 8:00–9:00 PM | Horn |
+| Saturday | 8:00–9:00 PM | Vidblainn |
 
-| Event | Day | Time | Location |
-| --- | --- | --- | --- |
-| **WoE** | Wednesday | 8:00–9:00 PM | Horn |
-| **WoE** | Saturday | 8:00–9:00 PM | Vidblainn |
-| **MoE** | Wednesday and Sunday | 8:00–9:00 PM | — |
+## MoE
+
+**MoE** is scheduled every **Wednesday and Sunday, 8:00–9:00 PM (GMT+8)**.
 
 Schedules may change through official announcements.
 
