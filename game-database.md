@@ -16,7 +16,7 @@ Search by item name or ID, or browse by item type. Item details include descript
 
 The **Map Database** lets you find maps by name or code, explore an interactive world map and minimap previews, and discover monsters found on each map. Browse map types such as towns, fields, dungeons, instances, and PK maps.
 
-Only maps enabled in the server's `maps.conf` appear in the database. Scripted or instance encounters may depend on their entry or event conditions.
+Only maps enabled on the server appear in the database.
 
 [Read the Map Database guide](map-database.md), or visit the [official Game Database](https://romidgard.com/database/) and select **Maps**.
 
