@@ -96,19 +96,8 @@ You can ask Dinorah to preview the available clothing colors before using a coup
 
 ## Important Note After Changing Job
 
-If you change jobs after dyeing your clothes, the client may temporarily display the **original clothing color**.
+If you change jobs after dyeing your clothes, your character may temporarily appear in the **original clothing color**.
 
 Simply **relog** and your dyed clothing color should appear again.
-
-## Quick Reference
-
-- **Name:** Stylist Dinorah Lacostt
-- **Available Colors:** Original, Option 1, Option 2
-- **Original Color:** 1 Original Clothing Dye Coupon
-- **Option 1:** 1 New Clothing Dye Coupon
-- **Option 2:** 1 New Clothing Dye Coupon
-- **Where to Buy Coupons:** Cash Merchant
-- **Supported Preview Classes:** Acolyte, Archer, Mage, Merchant, Novice/Super Novice, Swordsman, Thief, Taekwon, Gunslinger, Ninja
-- **After Job Change:** Relog if the original clothing color temporarily appears
 
 Return to [NPC & Services](npc-services.md) for other NPC guides.
