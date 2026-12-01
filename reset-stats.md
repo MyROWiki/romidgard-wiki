@@ -20,13 +20,7 @@ The Great Alchemist can be found in **Prontera at `155,285`**.
 | --- | --- | --- |
 | **Shard of Odin** | ![](images/premium_reset_stone.png) | Cash Merchant |
 
-## Where to Get
-
-The **Shard of Odin** can be purchased from the **Cash Merchant**.
-
-Purchase enough **Shard of Odin** for your Base Level before visiting The Great Alchemist.
-
-The number of **Shard of Odin** required depends on your **Base Level**.
+The number of **Shard of Odin** items required depends on your **Base Level**. Buy them from the Cash Merchant before visiting The Great Alchemist.
 
 | Base Level | Shard of Odin Required |
 | --- | ---: |
@@ -64,19 +58,5 @@ If any requirement is not met, the reset will not continue.
 The service resets your character's allocated stats back to **1** and returns the corresponding status points.
 
 This allows you to rebuild your stat distribution without changing your Base Level, Job Level, or class.
-
-## Quick Reference
-
-- **Name:** The Great Alchemist
-- **Location:** Prontera `155,285`
-- **Required Item:** Shard of Odin
-- **Where to Get:** Cash Merchant
-- **Base Level 1–40:** 1 Shard of Odin
-- **Base Level 41–70:** 2 Shard of Odin
-- **Base Level 71–90:** 3 Shard of Odin
-- **Base Level 91–99:** 4 Shard of Odin
-- **Weight Requirement:** 0
-- **Remove Before Reset:** Cart, Peco/mount, Falcon, and Cash Mount
-- **Result:** Stats return to 1 and status points are refunded
 
 Return to [NPC & Services](npc-services.md) for other NPC guides.
