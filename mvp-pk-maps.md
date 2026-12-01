@@ -4,6 +4,8 @@ Return of Midgard uses **PK-enabled MVP maps** for the Episode 12 era. Players h
 
 The list below reflects the current Episode 12 MVP-map configuration.
 
+You can also browse the [Map Database](map-database.md) to explore map previews and monsters associated with these locations.
+
 | Map | MVP / Encounter |
 | --- | --- |
 | `pay_dun04` | Moonlight Flower |
