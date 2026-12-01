@@ -25,6 +25,5 @@ Only maps enabled on the server appear in the database.
 - The database focuses on the server's Episode 12 monster and item data.
 - Custom Prontera NPC Shops, including the Supplies Shop, are not included in the database's official NPC shop listings. See [Prontera NPC Shops](prontera-npc-shops.md) for details.
 - Refer to [Rates](rates.md) for current server drop settings. Listed base drop chances should not be confused with server-adjusted drop chances.
-- Some images and details may be unavailable or updated as development continues.
 
 For gameplay guides, visit [Game Information](game-information.md).
