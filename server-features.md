@@ -46,7 +46,7 @@ Most regular items and monster drop tables follow Episode 12 data. Selected head
 
 ## Official Game Database
 
-Search Episode 12 monsters and items on the [official Game Database](https://romidgard.com/database/), including monster stats, drop sources, spawn locations, and item information. See the [Game Database guide](game-database.md) for details.
+Search Episode 12 monsters, items, and maps on the [official Game Database](https://romidgard.com/database/). The **Map Database** includes an interactive world map, minimaps, map categories, and monster listings for server-enabled maps. See the [Game Database guide](game-database.md) and [Map Database guide](map-database.md) for details.
 
 ## No Costume Items
 
