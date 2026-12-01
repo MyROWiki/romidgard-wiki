@@ -40,12 +40,6 @@ Your carrying-capacity training can be increased a maximum of **10 times**.
 | 10 completed sessions | Maximum carrying-capacity training reached |
 | No Gym Membership Card | Training cannot continue |
 
-## Maximum Training Limit
-
-Ripped Cabus allows a character to increase this carrying-capacity training up to **10 times**.
-
-After reaching the tenth training level, he will no longer accept additional carrying-capacity training for that character.
-
 ## Restoring Previous Training
 
 The dialogue option **“Um, my workouts wore off.”** is used to restore your previously recorded carrying-capacity training level if the skill is no longer active.
@@ -53,16 +47,5 @@ The dialogue option **“Um, my workouts wore off.”** is used to restore your 
 If the character already has prior training recorded, Ripped Cabus will reapply that same training level. This recovery option does **not** increase the level beyond what you previously earned.
 
 If the character has never trained with Ripped Cabus before, there is no previous training level to restore.
-
-## Quick Reference
-
-- **Name:** Ripped Cabus
-- **Location:** Prontera `150,280`
-- **Required Item:** Gym Membership Card
-- **Where to Buy:** Cash Merchant
-- **Cost per Training:** 1 Gym Membership Card
-- **Maximum Trainings:** 10
-- **Purpose:** Increase item carrying capacity
-- **Recovery Option:** “Um, my workouts wore off.” restores previously recorded training
 
 Return to [NPC & Services](npc-services.md) for other NPC guides.
