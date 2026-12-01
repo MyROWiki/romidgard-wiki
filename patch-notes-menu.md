@@ -1,5 +1,5 @@
 # 📝 Patch Notes
 
-No patch notes have been published yet. Check back here for future updates.
+For the latest patches, maintenance notices, and server updates, visit our [official Discord](https://romidgard.com/discord) and check **#patch-notes**.
 
-New patch notes will appear in this menu and will also be announced in the RO Midgard Discord **#patch-notes** channel.
+Wiki patch-note entries will be listed here when available.
