@@ -142,4 +142,4 @@ The server supports competitive and community activities such as PvP rankings, M
 
 ---
 
-This page is an overview. More detailed PvP, WoE, rankings, event, and client feature guides will be added as the wiki expands.
+This page summarizes the server's current gameplay features and links to related guides.
