@@ -8,7 +8,7 @@ Explore the **Return of Midgard Map Database** to find locations, browse maps, a
 
 Search for maps by name or map code, or browse the available map categories. Categories help you explore locations such as towns, fields, dungeons, instances, and PK maps, alongside other supported map types.
 
-**Map availability:** The database lists maps enabled in the server's `maps.conf`. A map from another Ragnarok episode or client file is not automatically available on Return of Midgard.
+**Map availability:** Only maps enabled on the server appear in the database.
 
 ## World Map and Minimaps
 
@@ -22,8 +22,6 @@ Search for maps by name or map code, or browse the available map categories. Cat
 Each map's monster information helps players find hunting locations. Open linked monster entries for more information in the [Monster Database](game-database.md).
 
 MVPs are highlighted in map monster listings where applicable. A map may also be identified as a **PK map** when PK is enabled there. See [MVP & PK Maps](mvp-pk-maps.md) for the server's published MVP-map PK list.
-
-Some bosses and instance monsters appear through scripts or instance events rather than ordinary natural spawns. Their availability can depend on the corresponding quest, instance, or event.
 
 ## Instance and Special Maps
 
