@@ -8,7 +8,7 @@ Raven Shield is part of our effort to maintain a fair playing environment and di
 
 - Download the game client only from the [official Download page](https://romidgard.com/home/download).
 - Run the official patcher and complete all updates before launching the game.
-- Avoid modifying the game executable or using unauthorized third-party programs while playing.
+- Do not modify game files or use unauthorized third-party programs while playing.
 - If you encounter a Game Guard warning or have trouble starting the client, contact the staff through our [official Discord](https://romidgard.com/discord) and include the exact error message or a screenshot.
 
 ## Fair Play
