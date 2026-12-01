@@ -35,6 +35,8 @@ Use the [official Return of Midgard Game Database](https://romidgard.com/databas
 
 Monster spawn locations follow the server's intended Episode 12 world and map setup.
 
+Browse the [Map Database](map-database.md) for server-enabled map listings, interactive map views, minimaps, monster locations, and special map categories such as PK and instance maps.
+
 ## Episode 12 Map Note: Ant Hell
 
 In the server's Episode 12 map setup, the entrance to **Ant Hell** is found on **`moc_fild20`** and is **not located on `cmd_fild08`**.
