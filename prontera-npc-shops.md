@@ -36,7 +36,7 @@ The shops are located in **Prontera** and arranged in two nearby groups.
 | **Prontera `148,75–78`** | Headgear Shops |
 | **Prontera `148,59–71`** | Armor, shield, garment, footgear, and accessory shops |
 
-These coordinates identify the NPC groups in the shop script. Speak to the individual shopkeepers to browse their available items.
+Use the coordinates above to find the shopkeepers. Speak to each one to browse their available items.
 
 ## Item Availability Rules
 
