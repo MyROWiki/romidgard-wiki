@@ -53,7 +53,7 @@ At **Job Level 40**, an eligible first-class character can choose from the secon
 
 Eligible regular second-class characters may begin **Rebirth** once they reach **Base Level 99 and Job Level 50**.
 
-The Job Changer changes an eligible character into a **High Novice** and resets their levels for the rebirth journey. The NPC is configured to **retain the previous class path** so the character can continue through the corresponding Transcendent progression.
+The Job Changer changes an eligible character into a **High Novice** and resets their levels for the rebirth journey. Your previous class path is retained so you can continue through the corresponding Transcendent progression.
 
 Rebirth is not an option for every Expanded class.
 
@@ -67,7 +67,7 @@ Rebirth is not an option for every Expanded class.
 
 ### Platinum Skills
 
-The Job Changer is configured to **automatically grant applicable Platinum (quest) skills** after a successful job change. Availability depends on the character's class.
+The Job Changer **automatically grants applicable Platinum (quest) skills** after a successful job change. Availability depends on the character's class.
 
 ## Why We Offer a Job Changer
 
