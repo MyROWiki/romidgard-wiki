@@ -18,6 +18,7 @@
   * [Premium Account Services](premium-account-services.md)
 * [⚔️ Game Information](game-information.md)
   * [Game Database](game-database.md)
+    * [Map Database](map-database.md)
     * [Open Game Database](https://romidgard.com/database/)
   * [Rates](rates.md)
   * [Server Features](server-features.md)
