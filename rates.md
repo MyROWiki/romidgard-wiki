@@ -11,11 +11,11 @@ The following are the **current published server rates** for Return of Midgard.
 
 ## Monster Drop Rates
 
-| Monster Category | Drop Rate | Status |
-| --- | --- | --- |
-| **Normal Monsters** | **90%** | Current published setting |
-| **Boss (MVP) Monsters** | **x1** | Confirmed |
-| **Mini-Boss Monsters** | **x1** | Confirmed |
+| Monster Category | Drop Rate |
+| --- | --- |
+| **Normal Monsters** | **90%** |
+| **Boss (MVP) Monsters** | **x1** |
+| **Mini-Boss Monsters** | **x1** |
 
 **Important:** The **90%** normal monster drop setting is separate from the **x1** Mini-Boss and Boss (MVP) drop rates.
 
