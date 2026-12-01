@@ -25,9 +25,7 @@ Both Premium Boxes use the same item preview image. To activate Premium, obtain 
 
 Premium Boxes can be purchased from the **Cash Merchant in Prontera** and from Cash Merchants located in other towns.
 
-A complete list of **Cash Merchant locations and coordinates** will be added to this wiki later.
-
-> **Change Name Service:** A **Ticket of Identification** is also required when using this specific Premium service. Its preview and acquisition details will be added once documented.
+> **Change Name Service:** A **Ticket of Identification** is required to use this Premium service.
 
 ## Premium Account Notification
 
@@ -73,6 +71,3 @@ Premium services are available from **Kafra Premium Service** at the following l
 | Moscovia | `226,191` |
 | Hugel | `98,167` |
 
----
-
-Premium service details may be expanded as additional player guides and Cash Merchant location information are added to the wiki.
