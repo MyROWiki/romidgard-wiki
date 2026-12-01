@@ -5,6 +5,7 @@ Explore the main gameplay information for **Return of Midgard** and its Episode 
 ## Guides
 
 - [Game Database](game-database.md) — search monsters and items, check drops, spawn locations, and item sources on the [official website](https://romidgard.com/database/).
+- [Map Database](map-database.md) — explore the world map, search available maps, view minimaps, and discover monsters by map.
 
 - [Rates](rates.md) — current Base and Job EXP rates, monster drop settings, and Mini-Boss rate status.
 - [Refining Guide](refining-guide.md) — classic normal and enriched refinement rates, materials, and NPC map reference.
