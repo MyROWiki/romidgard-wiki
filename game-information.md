@@ -15,4 +15,3 @@ Explore the main gameplay information for **Return of Midgard** and its Episode 
 - [Disabled & Unsupported Content](disabled-unsupported-content.md) — features, systems, behaviors, or content that are currently disabled or unsupported.
 - [Differences from Other Servers](differences-from-other-servers.md) — organized guides on classic UI, gameplay differences, item availability, and client features.
 
-More game-information guides will be added as the wiki expands.
