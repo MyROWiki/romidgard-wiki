@@ -114,6 +114,3 @@ The playable world is limited to content appropriate for **Episode 12 and earlie
 
 For item, monster-drop, map, and database scope details, see [Episode 12: The Demise of Morroc](episode-12-the-demise-of-morroc.md).
 
-## Official Reference
-
-This page summarizes Return of Midgard's main gameplay settings. When a setting changes, the current version of this wiki should be treated as the player-facing reference.
