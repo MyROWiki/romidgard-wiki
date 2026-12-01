@@ -46,7 +46,7 @@ Most regular items and monster drop tables follow Episode 12 data. Selected head
 
 ## Official Game Database
 
-Search Episode 12 monsters, items, and maps on the [official Game Database](https://romidgard.com/database/). The **Map Database** includes an interactive world map, minimaps, map categories, and monster listings for server-enabled maps. See the [Game Database guide](game-database.md) and [Map Database guide](map-database.md) for details.
+Search Episode 12 monsters, items, and maps on the [official Game Database](https://romidgard.com/database/). The **Map Database** includes an interactive world map, minimaps, map categories, and monster listings for available maps. See the [Game Database guide](game-database.md) and [Map Database guide](map-database.md) for details.
 
 ## No Costume Items
 
@@ -115,17 +115,19 @@ Players can test builds, equipment, and teamwork through supported PvP environme
 
 **Battlegrounds is implemented and available** as part of Return of Midgard's classic Episode 12 gameplay experience.
 
-## War of Emperium
+## War of Emperium (WoE) & MoE
 
 ### Current Schedule
 
-War of Emperium is currently scheduled **every day from 8:00 PM to 9:00 PM (GMT+8)**.
+All times are **GMT+8 (Philippine Time)**.
 
-The daily schedule gives players and guilds more opportunities to participate in WoE, test builds and teamwork, and compete for castles. The schedule may be adjusted later based on community activity, guild participation, and overall server population.
+| Event | Day | Time | Location |
+| --- | --- | --- | --- |
+| **WoE** | Wednesday | 8:00–9:00 PM | Horn |
+| **WoE** | Saturday | 8:00–9:00 PM | Vidblainn |
+| **MoE** | Wednesday and Sunday | 8:00–9:00 PM | — |
 
-| Day | Time |
-| --- | --- |
-| Every Day | 8:00 PM–9:00 PM |
+Schedules may change through official announcements.
 
 ## Premium Account
 
