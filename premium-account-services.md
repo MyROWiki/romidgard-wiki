@@ -24,6 +24,10 @@ Premium gives your account **3 additional character slots**, increasing the tota
 | Regular | **6** |
 | Premium | **9** (6 regular + 3 additional) |
 
+The additional slots appear in the Character Selection screen:
+
+![Three additional Premium character slots](images/prem_slot.jpg)
+
 You can create and play characters in the additional slots while Premium is active.
 
 ### When Premium Expires
