@@ -132,7 +132,7 @@ Schedules may change through official announcements.
 
 ## Premium Account
 
-Premium is an optional account-wide service with EXP, drop, storage, travel, and service benefits. Active Premium also provides **3 additional character slots**, increasing the account's available slots from **6 to 9**.
+Premium is an optional account-wide service with EXP, drop, storage, travel, and service benefits. Active Premium increases **Kafra Storage from 300 to 600 slots** and adds **3 character slots**, increasing the total from **6 to 9**.
 
 For activation instructions, Premium benefits, notifications, Premium Kafra services, and NPC locations, see [Premium Account Services](premium-account-services.md).
 
