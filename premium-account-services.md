@@ -9,11 +9,24 @@ While Premium is active, the account receives:
 - **+50% EXP Rate**
 - **+50% Drop Rate**
 - **50% Reduced Death Penalty**
-- **Increased Kafra Storage**
+- **Increased Kafra Storage** (300 to 600 slots)
 - **3 Additional Character Slots** (9 total while Premium is active)
 - **Access to the Dungeon Teleport NPC and Agit Maps**
 - **Change Name Service** — a **Ticket of Identification is still required** when using this service.
 - **Repair Service**
+
+## Increased Kafra Storage
+
+Active Premium increases your personal **Kafra Storage capacity** from **300 to 600 slots**.
+
+| Account | Kafra Storage Capacity |
+| --- | ---: |
+| Regular | **300 slots** |
+| Premium | **600 slots** |
+
+You can use your usual Kafra Storage to store more items while Premium is active.
+
+**When Premium expires:** Your storage limit returns to **300 slots**. Items already in storage are **not deleted**. If your storage contains more than 300 slots' worth of items, you can take items out, but you cannot deposit more until you are below the regular storage limit.
 
 ## Additional Character Slots
 
@@ -24,11 +37,16 @@ Premium gives your account **3 additional character slots**, increasing the tota
 | Regular | **6** |
 | Premium | **9** (6 regular + 3 additional) |
 
-The additional slots appear in the Character Selection screen:
+### Character Selection Screen
+
+The three extra slots are marked **Premium Service** in the Character Selection screen:
 
 ![Three additional Premium character slots](images/prem_slot.jpg)
 
-You can create and play characters in the additional slots while Premium is active.
+- **Premium Service** identifies slots reserved for Premium members.
+- **Not Available** means a slot is currently locked. To use a Premium slot, your account must have active Premium.
+
+You can create and play characters in these additional slots while Premium is active.
 
 ### When Premium Expires
 
