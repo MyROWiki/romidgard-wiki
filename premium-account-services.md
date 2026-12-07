@@ -10,9 +10,30 @@ While Premium is active, the account receives:
 - **+50% Drop Rate**
 - **50% Reduced Death Penalty**
 - **Increased Kafra Storage**
+- **3 Additional Character Slots** (9 total while Premium is active)
 - **Access to the Dungeon Teleport NPC and Agit Maps**
 - **Change Name Service** — a **Ticket of Identification is still required** when using this service.
 - **Repair Service**
+
+## Additional Character Slots
+
+Premium gives your account **3 additional character slots**, increasing the total from **6 to 9** while Premium is active.
+
+| Account | Available Character Slots |
+| --- | ---: |
+| Regular | **6** |
+| Premium | **9** (6 regular + 3 additional) |
+
+You can create and play characters in the additional slots while Premium is active.
+
+### When Premium Expires
+
+- Your characters in the additional slots are **not deleted**.
+- Your **6 regular character slots** remain accessible.
+- Characters in the additional Premium slots cannot be accessed again until Premium is reactivated.
+- If you are already playing a character from an additional slot when Premium expires, you can continue that session. Once you log out, you will need active Premium to log in to that character again.
+
+**The 3 additional slots are available only while Premium is active.**
 
 ## Required Items
 
